@@ -1,0 +1,6 @@
+# The repository contains a pre-built static site packaged as a zip archive
+# (no source code or package.json). The build extracts it to ./dist, which
+# already includes the app's _redirects (SPA fallback) and _headers files.
+[build]
+  command = "unzip -oq our-chat-netlify-dist.zip"
+  publish = "dist"
